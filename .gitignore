@@ -1,0 +1,19 @@
+# Test data: real maps and databases never go in the repository
+*.osz
+*.db
+test-songs/
+
+# Build output
+bin/
+obj/
+target/
+dist/
+node_modules/
+__pycache__/
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

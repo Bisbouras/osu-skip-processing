@@ -19,7 +19,7 @@ How the chats work together: `docs/chat-roles.md`. What comes next, and what was
 | `docs/chat-roles.md`, `docs/brief-template.md` | How the chats split the work, and the form for a task |
 | `docs/plans.md`, `docs/findings.md` | What comes next, and the bugs. Not in git, because the repository is public |
 | `CHANGELOG.md` | What changed in each version |
-| `C:\osu-research` | The test maps and the steps for the test profile. Not in the repository |
+| `C:\osu-research` | The test maps (`batch`), the owner's steps for the test install (`INSTRUCTIONS.txt`) and a backup of the real databases (`real-backup`). Not in the repository |
 | `C:\osu-test` | The test install of osu!. Not in the repository |
 
 ## Why osu! is slow at this

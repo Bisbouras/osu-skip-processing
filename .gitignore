@@ -3,6 +3,13 @@
 *.db
 test-songs/
 
+# The repository is public: plans and open bugs stay on this computer
+docs/plans.md
+docs/findings.md
+
+# Claude Code's extra copies of the project
+.claude/worktrees/
+
 # Build output
 bin/
 obj/
